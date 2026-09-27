@@ -4,7 +4,7 @@ description: Prüft einen gebauten Prototyp gegen eine Eval.md und liefert PASS/
 allowed-tools: Read, Write, Bash
 ---
 
-> **Hinweis:** Verwende ausschließlich die eingebauten `Read`- und `Write`-Tools. Keine MCP-Tools.
+> **Hinweis:** Verwende die eingebauten `Read`- und `Write`-Tools, dazu `Bash` nur für die Browser-Prüfung in Schritt 2. Keine MCP-Tools.
 
 # Skill: Eval Runner
 
