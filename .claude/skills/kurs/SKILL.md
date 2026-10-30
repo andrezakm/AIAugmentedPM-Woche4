@@ -63,7 +63,7 @@ Keine. Kein Python, kein Server, keine Installation. Der Prototyp entsteht als e
 
 ## Schritt 1: Einführung — Spec, Eval und das Ecosystem
 
-In Woche 3 hast du gelernt: CLAUDE.md, Skills, Agents. Heute kommen zwei neue Konzepte dazu — aber sie sind keine neuen Werkzeuge. Sie sind **Input-Dateien für Skills**.
+In Woche 2 und 3 hast du gelernt: CLAUDE.md, Skills, Agents. Heute kommen zwei neue Konzepte dazu — aber sie sind keine neuen Werkzeuge. Sie sind **Input-Dateien für Skills**.
 
 | Datei | Was es ist | Wer schreibt es | Wer liest es |
 |-------|-----------|-----------------|--------------|
