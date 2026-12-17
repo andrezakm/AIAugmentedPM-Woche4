@@ -26,4 +26,4 @@ Eine lokale App die die Backlog-CSV einliest, Features nach einem gewichteten Sc
 - Keine Bearbeitung der Daten in der App — CSV wird extern gepflegt
 - Kein User-Management
 - Keine komplexen Scoring-Modelle — einfache Gewichtung reicht
-- Läuft lokal, gestartet mit einem Befehl
+- Läuft lokal und öffnet sich per Doppelklick im Browser

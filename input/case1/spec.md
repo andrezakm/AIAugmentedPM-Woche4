@@ -8,7 +8,7 @@
 
 ## Zweck
 
-NeoEmployee PMs sollen nach einem pattern-agent-Run die identifizierten Feedback-Cluster schnell sichten und nach Quelle filtern können — ohne eine Markdown-Datei manuell zu lesen.
+NeoEmployee PMs sollen nach einem Lauf des Agenten pattern-decision die identifizierten Feedback-Cluster schnell sichten und nach Quelle filtern können — ohne eine Markdown-Datei manuell zu lesen.
 
 ## Nutzer
 
@@ -17,7 +17,7 @@ NeoEmployee PMs und Berater, 1–2 Personen, nach einem Analyse-Run. Technisches
 ## Daten-Input
 
 - Datei: `input/case1/data/clusters.md`
-- Format: Markdown mit Struktur aus dem pattern-agent
+- Format: Markdown mit der Struktur, die pattern-decision schreibt
 - Cluster-Struktur: `## Cluster N: [Name]`, darunter Häufigkeit, Zusammenfassung, Belege mit Quellenangabe
 - Quellen-Tags in Belegen: slack, email, interview, internal (aus Absender oder Dateiname erkennbar)
 

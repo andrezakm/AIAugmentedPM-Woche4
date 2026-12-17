@@ -213,7 +213,7 @@ Notiere:
 **Wenn ein Kriterium FAIL ist — Vorgehen:**
 1. Ist die Pass-Bedingung eindeutig formuliert? → Wenn nein: Eval-Punkt korrigieren, nicht die App
 2. Ist die App eindeutig falsch? → Claude fragen: *"E7 ist FAIL — [was du siehst]. Schau dir app.html an."*
-3. Ist es ein visuelles Problem (Layout, Farbe)? → UNKLAR setzen, nicht FAIL — das kann der eval-runner nicht beurteilen
+3. Ist es ein visuelles Problem (Layout, Farbe)? → Steht dazu ein Kriterium in der Eval, etwa ein Farbwert oder ein Abstand, ist es ein FAIL wie jedes andere. Steht keines drin, setz UNKLAR und überleg, ob du ein Kriterium ergänzt
 4. Ist der Fehler im Brief oder in der Spec entstanden? → Dort ansetzen, nicht im Code
 
 Faustregel: Fix immer so früh wie möglich in der Kette — Brief → Spec → Eval → Code.
