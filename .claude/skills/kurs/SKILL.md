@@ -1,12 +1,12 @@
 ---
 name: kurs
-description: Startet den interaktiven 10-Schritte-Kurspfad für Woche 4 (Spec, Eval, Prototyp) — der Einstiegspunkt für die gesamte Woche.
+description: Startet den interaktiven 10-Schritte-Kurspfad für Woche 4, Teil 1 (Spec, Eval, Prototyp) — der Einstiegspunkt für Teil 1 der Woche.
 disable-model-invocation: true
 ---
 
-# Kurs: Woche 4 — Spec, Eval & Prototyp
+# Kurs: Woche 4, Teil 1 — Spec, Eval & Prototyp
 
-Willkommen in Woche 4. Es geht um den vielleicht wichtigsten PM-Skill überhaupt: aus einer Idee eine klare Beschreibung machen (die **Spec**), festlegen, wann sie erfüllt ist (die **Eval**), daraus einen lauffähigen Prototypen entstehen lassen und ihn dann prüfen. Nichts davon ist neu erfunden — neu ist nur, dass wir es so aufschreiben, dass ein Agent direkt danach arbeiten kann. Der Kurs hat 10 Schritte. Du navigierst mit "weiter" (nächster Schritt) oder "Schritt X" (direkt springen).
+Willkommen in Woche 4, Teil 1. Es geht um den vielleicht wichtigsten PM-Skill überhaupt: aus einer Idee eine klare Beschreibung machen (die **Spec**), festlegen, wann sie erfüllt ist (die **Eval**), daraus einen lauffähigen Prototypen entstehen lassen und ihn dann prüfen. Nichts davon ist neu erfunden — neu ist nur, dass wir es so aufschreiben, dass ein Agent direkt danach arbeiten kann. Der Kurs hat 10 Schritte. Du navigierst mit "weiter" (nächster Schritt) oder "Schritt X" (direkt springen).
 
 ## Was du davon hast
 
@@ -163,12 +163,12 @@ Sag "weiter" für Schritt 6.
 
 > "Führe /build-eval aus für input/case1/brief.md"
 
-Der Skill führt alle drei Schritte durch: Spec → Eval → Prototyp.
+Spec und Eval aus den Schritten davor liegen schon bereit. Der Skill erkennt das, verwendet beide und baut daraus den Prototyp. Fehlt eine der beiden Dateien, schreibt er sie vorher.
 Beobachte was passiert. Schau in die entstehenden Dateien.
 
 Nach dem Lauf: `prototype/case1/app.html` und `prototype/case1/data.js` liegen bereit.
 
-**Reflexion:** In welchem der drei Schritte wärst du am ehesten reingegangen — und warum?
+**Reflexion:** Der Prototyp entsteht allein aus der Spec. Welche Stelle der Spec hat am meisten Einfluss darauf, wie er aussieht und was er kann?
 
 Sag "weiter" für Schritt 7.
 
@@ -176,7 +176,7 @@ Sag "weiter" für Schritt 7.
 
 ## Schritt 7: Prototyp öffnen
 
-Öffne `prototype/case1/app.html` per Doppelklick im Finder. Kein Terminal, kein Befehl, kein Server.
+Öffne `prototype/case1/app.html` per Doppelklick in deinem Dateiordner. Kein Terminal, kein Befehl, kein Server.
 
 > **Wichtig, sonst suchst du einen Fehler, den es nicht gibt:** Öffne die Datei wirklich im Browser, nicht in einem eingebauten Vorschaufenster. In so einer Vorschau steht die Seite unter einer `data:`-Adresse statt unter `file://` — sie kann dort keine Nachbardateien laden und zeigt deshalb statt der Daten den Hinweis „Diese Ansicht zeigt die Seite ohne Daten". Das ist die Vorschau, nicht die App.
 
@@ -274,6 +274,8 @@ Jetzt Durchlauf 2. Kein Kurs, kein Guide.
 Starte neu mit: *"Führe /build-eval aus für input/case2/brief.md. Dann /eval-runner. Ich will das Ergebnis."*
 
 Lass laufen. Schau auf den Output. Urteile.
+
+Weiter geht es mit Teil 2 der Woche, Features mit KI. Dafür gibt es ein eigenes Repo mit eigenem Kurs: AIAugmentedPM-AIEval. Den Link findest du in der Lektion „Teil 2, Lektion 1“ auf der Plattform.
 
 ---
 

@@ -1,4 +1,4 @@
-# Woche 4: Spec, Eval & Prototyp
+# Woche 4, Teil 1: Spec, Eval & Prototyp
 
 In dieser Woche lernst du den PM-Kernskill: ein Feature spezifizieren, Abnahmekriterien definieren und einen funktionalen Prototypen bauen — und evaluieren. Du lernst außerdem, einem autonomen System schrittweise mehr Kontrolle zu übergeben.
 
@@ -33,7 +33,7 @@ Oder einfach sagen: "starte den Kurs"
 | `.claude/skills/build-eval/` | Orchestriert Spec → Eval → Prototyp als `/build-eval` |
 | `context/` | NeoEmployee-Kontext (company.md, strategy.md) |
 | `input/case1/` | Feedback Cluster Viewer — alles vorgegeben |
-| `input/case2/` | Feature Backlog Prioritizer — Brief + Daten vorgegeben |
+| `input/case2/` | Feature Backlog Prioritizer — Brief, Daten, Spec und Eval liegen bereit; du gehst die Kette ohne Anleitung durch |
 | `prototype/` | Generierte Prototypen (`app.html` + `data.js`) |
 | `output/` | Eval-Ergebnisse (entstehen beim Ausführen) |
 | `doc/` | Zusatzmaterial |
